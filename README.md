@@ -54,6 +54,10 @@ The QVM is a standalone crate. Quantova-Chain composes it into the node as the e
 
 Live on the Quantova network. The chain pins a QVM commit as its execution crate. Contract transactions are admitted under a per block compute budget and an admission ceiling, so on chain compute is metered and bounded rather than open ended.
 
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
+
 ## License
 
 Dual licensed under Apache 2.0 and MIT. See `LICENSE-APACHE` and `LICENSE-MIT`.
